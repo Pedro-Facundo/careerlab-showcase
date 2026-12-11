@@ -1,0 +1,306 @@
+{
+  "contract_version": "transition-v0.1-contract",
+  "cases": [
+    {
+      "id": "implementation_work_bridge_supported",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Implementation Specialist"],
+        "role_preferences": [
+          {"role": "Implementation Specialist", "tier": "primary"}
+        ],
+        "evidence": [
+          {
+            "title": "Workflow rollout",
+            "evidence_type": "work_project",
+            "competencies": ["Implementation", "Process mapping", "Client training"],
+            "transferable_to": ["Implementation Specialist"],
+            "verification": "source_supported"
+          }
+        ]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Implementation Specialist",
+        "company": "Synthetic Co",
+        "description": "Synthetic contract fixture.",
+        "required_skills": ["Implementation", "Process mapping"],
+        "preferred_skills": ["Client training"]
+      },
+      "expected": {
+        "band": "supported",
+        "min_distinct_competencies": 3,
+        "ceiling_reasons": []
+      }
+    },
+    {
+      "id": "application_work_experience_supported",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Application Specialist"],
+        "role_preferences": [
+          {"role": "Application Specialist", "tier": "adjacent"}
+        ],
+        "evidence": [
+          {
+            "title": "Technical application support",
+            "evidence_type": "work_experience",
+            "competencies": ["Diagnostic workflows", "Technical training", "Technical support"],
+            "transferable_to": ["Application Specialist"],
+            "verification": "source_supported"
+          }
+        ]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Application Specialist",
+        "company": "Synthetic Co",
+        "description": "Synthetic contract fixture.",
+        "required_skills": ["Diagnostic workflows", "Technical training"],
+        "preferred_skills": ["Technical support"]
+      },
+      "expected": {
+        "band": "supported",
+        "min_distinct_competencies": 3,
+        "ceiling_reasons": []
+      }
+    },
+    {
+      "id": "personal_project_ceiling_review",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Implementation Specialist"],
+        "role_preferences": [
+          {"role": "Implementation Specialist", "tier": "primary"}
+        ],
+        "evidence": [
+          {
+            "title": "Personal automation project",
+            "evidence_type": "personal_project",
+            "competencies": ["Implementation", "Process mapping", "System integration"],
+            "transferable_to": ["Implementation Specialist"],
+            "verification": "observed"
+          }
+        ]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Implementation Specialist",
+        "company": "Synthetic Co",
+        "description": "Synthetic contract fixture.",
+        "required_skills": ["Implementation", "Process mapping"],
+        "preferred_skills": ["System integration"]
+      },
+      "expected": {
+        "band": "review",
+        "required_ceiling_reason": "personal_project_only"
+      }
+    },
+    {
+      "id": "specialized_domain_gap_weak",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Application Specialist"],
+        "role_preferences": [
+          {"role": "Application Specialist", "tier": "development"}
+        ],
+        "evidence": [
+          {
+            "title": "General application support",
+            "evidence_type": "work_experience",
+            "competencies": ["Client training", "Technical support"],
+            "transferable_to": ["Application Specialist"],
+            "verification": "source_supported"
+          }
+        ]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "HPLC Application Scientist",
+        "company": "Synthetic Co",
+        "description": "Synthetic contract fixture.",
+        "required_skills": ["HPLC", "Chromatography"],
+        "preferred_skills": ["Method development"]
+      },
+      "expected": {
+        "band": "weak",
+        "required_ceiling_reason": "no_structured_skill_bridge",
+        "unmatched_required_skills": ["HPLC", "Chromatography"]
+      }
+    },
+    {
+      "id": "unverified_only_unknown",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Implementation Specialist"],
+        "role_preferences": [
+          {"role": "Implementation Specialist", "tier": "primary"}
+        ],
+        "evidence": [
+          {
+            "title": "Unverified implementation claim",
+            "evidence_type": "work_project",
+            "competencies": ["Implementation", "Process mapping"],
+            "transferable_to": ["Implementation Specialist"],
+            "verification": "unverified"
+          }
+        ]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Implementation Specialist",
+        "company": "Synthetic Co",
+        "description": "Synthetic contract fixture.",
+        "required_skills": ["Implementation", "Process mapping"]
+      },
+      "expected": {
+        "band": "unknown",
+        "score": null,
+        "ignored_verification": "unverified"
+      }
+    },
+    {
+      "id": "redundant_competency_counts_once",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Implementation Specialist"],
+        "role_preferences": [
+          {"role": "Implementation Specialist", "tier": "primary"}
+        ],
+        "evidence": [
+          {
+            "title": "Project A",
+            "evidence_type": "work_project",
+            "competencies": ["Implementation"],
+            "transferable_to": ["Implementation Specialist"],
+            "verification": "user_confirmed"
+          },
+          {
+            "title": "Project B",
+            "evidence_type": "work_project",
+            "competencies": ["Implementation"],
+            "transferable_to": ["Implementation Specialist"],
+            "verification": "source_supported"
+          },
+          {
+            "title": "Project C",
+            "evidence_type": "work_project",
+            "competencies": ["Implementation"],
+            "transferable_to": ["Implementation Specialist"],
+            "verification": "observed"
+          }
+        ]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Implementation Specialist",
+        "company": "Synthetic Co",
+        "description": "Synthetic contract fixture.",
+        "required_skills": ["Implementation", "Process mapping", "Stakeholder management"]
+      },
+      "expected": {
+        "band": "review",
+        "distinct_matched_competencies": 1,
+        "best_signal_verification": "observed"
+      }
+    },
+    {
+      "id": "formal_experience_personal_only_review",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Integration Specialist"],
+        "role_preferences": [
+          {"role": "Integration Specialist", "tier": "development"}
+        ],
+        "evidence": [
+          {
+            "title": "Personal integration lab",
+            "evidence_type": "personal_project",
+            "competencies": ["System integration", "API integration"],
+            "transferable_to": ["Integration Specialist"],
+            "verification": "observed"
+          }
+        ]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Integration Specialist",
+        "company": "Synthetic Co",
+        "description": "Synthetic contract fixture.",
+        "required_skills": ["System integration", "API integration"],
+        "min_years_experience": 3
+      },
+      "expected": {
+        "band": "review",
+        "required_ceiling_reasons": ["personal_project_only", "formal_experience_not_supported"]
+      }
+    },
+    {
+      "id": "language_gap_caps_review",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Application Specialist"],
+        "role_preferences": [
+          {"role": "Application Specialist", "tier": "primary"}
+        ],
+        "languages": [
+          {"name": "English", "proficiency": "basic"}
+        ],
+        "evidence": [
+          {
+            "title": "Application rollout",
+            "evidence_type": "work_experience",
+            "competencies": ["Diagnostic workflows", "Technical training", "Technical support"],
+            "transferable_to": ["Application Specialist"],
+            "verification": "observed"
+          }
+        ]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Application Specialist",
+        "company": "Synthetic Co",
+        "description": "Synthetic contract fixture.",
+        "required_skills": ["Diagnostic workflows", "Technical training"],
+        "preferred_skills": ["Technical support"],
+        "language_requirements": [
+          {"name": "English", "proficiency": "advanced"}
+        ]
+      },
+      "expected": {
+        "band": "review",
+        "required_ceiling_reason": "language_requirement_unmet"
+      }
+    },
+    {
+      "id": "outside_declared_direction_not_supported",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Implementation Specialist"],
+        "role_preferences": [
+          {"role": "Implementation Specialist", "tier": "primary"}
+        ],
+        "evidence": [
+          {
+            "title": "Customer support work",
+            "evidence_type": "work_experience",
+            "competencies": ["Customer support", "Issue triage"],
+            "transferable_to": ["Customer Support Specialist"],
+            "verification": "observed"
+          }
+        ]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Customer Support Specialist",
+        "company": "Synthetic Co",
+        "description": "Synthetic contract fixture.",
+        "required_skills": ["Customer support", "Issue triage"]
+      },
+      "expected": {
+        "band": "review",
+        "required_ceiling_reason": "outside_declared_direction"
+      }
+    }
+  ]
+}

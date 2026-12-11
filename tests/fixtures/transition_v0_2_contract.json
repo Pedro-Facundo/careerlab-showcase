@@ -1,0 +1,347 @@
+{
+  "contract_version": "transition-v0.2-representation-contract",
+  "cases": [
+    {
+      "id": "implementation_hyphen_qualifier_keeps_direction",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Implementation Analyst"],
+        "role_preferences": [{"role": "Implementation Analyst", "tier": "primary"}],
+        "evidence": [{
+          "title": "Workflow rollout",
+          "evidence_type": "work_project",
+          "competencies": ["Client training", "Troubleshooting"],
+          "transferable_to": ["Implementation Analyst"],
+          "verification": "source_supported"
+        }]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Implementation Analyst - Hospital Platform",
+        "company": "Synthetic Co",
+        "description": "Synthetic representation fixture.",
+        "required_skills": ["Customer training", "Problem solving"]
+      },
+      "expected": {
+        "band": "supported",
+        "direction_declared": true,
+        "matched_required_skills": ["Customer training", "Problem solving"],
+        "forbidden_ceiling_reasons": ["outside_declared_direction", "no_structured_skill_bridge"]
+      }
+    },
+    {
+      "id": "laboratory_pipe_qualifier_keeps_direction",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Biomedical Analyst"],
+        "role_preferences": [{"role": "Biomedical Analyst", "tier": "adjacent"}],
+        "evidence": [{
+          "title": "Clinical laboratory work",
+          "evidence_type": "work_experience",
+          "competencies": ["Laboratory routine"],
+          "transferable_to": ["Biomedical Analyst"],
+          "verification": "source_supported"
+        }]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Biomedical Analyst | South Region",
+        "company": "Synthetic Co",
+        "description": "Synthetic representation fixture.",
+        "required_skills": ["Clinical laboratory experience"]
+      },
+      "expected": {
+        "band": "supported",
+        "direction_declared": true,
+        "matched_required_skills": ["Clinical laboratory experience"],
+        "forbidden_ceiling_reasons": ["outside_declared_direction", "no_structured_skill_bridge"]
+      }
+    },
+    {
+      "id": "sales_modifier_blocks_technical_direction",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Application Specialist"],
+        "role_preferences": [{"role": "Application Specialist", "tier": "primary"}],
+        "evidence": [{
+          "title": "Application enablement",
+          "evidence_type": "work_experience",
+          "competencies": ["Client training"],
+          "transferable_to": ["Application Specialist"],
+          "verification": "observed"
+        }]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Sales Application Specialist - São Paulo",
+        "company": "Synthetic Co",
+        "description": "Synthetic representation fixture.",
+        "required_skills": ["Customer training"]
+      },
+      "expected": {
+        "band": "review",
+        "direction_declared": false,
+        "required_ceiling_reason": "outside_declared_direction"
+      }
+    },
+    {
+      "id": "troubleshooting_alias_matches_problem_solving",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Technical Support Specialist"],
+        "role_preferences": [{"role": "Technical Support Specialist", "tier": "primary"}],
+        "evidence": [{
+          "title": "Support operations",
+          "evidence_type": "work_experience",
+          "competencies": ["Troubleshooting"],
+          "transferable_to": ["Technical Support Specialist"],
+          "verification": "observed"
+        }]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Technical Support Specialist",
+        "company": "Synthetic Co",
+        "description": "Synthetic representation fixture.",
+        "required_skills": ["Solução de problemas"]
+      },
+      "expected": {
+        "band": "supported",
+        "matched_required_skills": ["Solução de problemas"],
+        "forbidden_ceiling_reasons": ["no_structured_skill_bridge"]
+      }
+    },
+    {
+      "id": "client_training_alias_matches_user_training",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Implementation Specialist"],
+        "role_preferences": [{"role": "Implementation Specialist", "tier": "primary"}],
+        "evidence": [{
+          "title": "User rollout",
+          "evidence_type": "work_project",
+          "competencies": ["Client training"],
+          "transferable_to": ["Implementation Specialist"],
+          "verification": "observed"
+        }]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Implementation Specialist",
+        "company": "Synthetic Co",
+        "description": "Synthetic representation fixture.",
+        "required_skills": ["Treinamento de usuários"]
+      },
+      "expected": {
+        "band": "supported",
+        "matched_required_skills": ["Treinamento de usuários"],
+        "forbidden_ceiling_reasons": ["no_structured_skill_bridge"]
+      }
+    },
+    {
+      "id": "laboratory_routine_alias_matches_clinical_laboratory",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Application Specialist"],
+        "role_preferences": [{"role": "Application Specialist", "tier": "adjacent"}],
+        "evidence": [{
+          "title": "Laboratory work",
+          "evidence_type": "work_experience",
+          "competencies": ["Rotina laboratorial"],
+          "transferable_to": ["Application Specialist"],
+          "verification": "source_supported"
+        }]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Application Specialist",
+        "company": "Synthetic Co",
+        "description": "Synthetic representation fixture.",
+        "required_skills": ["Clinical laboratory experience"]
+      },
+      "expected": {
+        "band": "supported",
+        "matched_required_skills": ["Clinical laboratory experience"],
+        "forbidden_ceiling_reasons": ["no_structured_skill_bridge"]
+      }
+    },
+    {
+      "id": "customer_interface_alias_matches_relationship",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Application Specialist"],
+        "role_preferences": [{"role": "Application Specialist", "tier": "adjacent"}],
+        "evidence": [{
+          "title": "Client-facing diagnostic work",
+          "evidence_type": "work_experience",
+          "competencies": ["Interface com clientes"],
+          "transferable_to": ["Application Specialist"],
+          "verification": "observed"
+        }]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Application Specialist",
+        "company": "Synthetic Co",
+        "description": "Synthetic representation fixture.",
+        "required_skills": ["Customer relationship"]
+      },
+      "expected": {
+        "band": "supported",
+        "matched_required_skills": ["Customer relationship"],
+        "forbidden_ceiling_reasons": ["no_structured_skill_bridge"]
+      }
+    },
+    {
+      "id": "generic_automation_does_not_match_industrial_automation",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Automation Analyst"],
+        "role_preferences": [{"role": "Automation Analyst", "tier": "development"}],
+        "evidence": [{
+          "title": "Workflow automation",
+          "evidence_type": "work_project",
+          "competencies": ["Automação"],
+          "transferable_to": ["Automation Analyst"],
+          "verification": "observed"
+        }]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Automation Analyst",
+        "company": "Synthetic Co",
+        "description": "Synthetic representation fixture.",
+        "required_skills": ["Automação Industrial"]
+      },
+      "expected": {
+        "band": "weak",
+        "required_ceiling_reason": "no_structured_skill_bridge",
+        "unmatched_required_skills": ["Automação Industrial"]
+      }
+    },
+    {
+      "id": "implementation_does_not_match_parameterization",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Implementation Analyst"],
+        "role_preferences": [{"role": "Implementation Analyst", "tier": "primary"}],
+        "evidence": [{
+          "title": "Implementation work",
+          "evidence_type": "work_project",
+          "competencies": ["Implementation"],
+          "transferable_to": ["Implementation Analyst"],
+          "verification": "observed"
+        }]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Implementation Analyst",
+        "company": "Synthetic Co",
+        "description": "Synthetic representation fixture.",
+        "required_skills": ["Parametrização"]
+      },
+      "expected": {
+        "band": "weak",
+        "required_ceiling_reason": "no_structured_skill_bridge",
+        "unmatched_required_skills": ["Parametrização"]
+      }
+    },
+    {
+      "id": "clinical_laboratory_does_not_match_hplc",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Application Specialist"],
+        "role_preferences": [{"role": "Application Specialist", "tier": "primary"}],
+        "evidence": [{
+          "title": "Clinical laboratory work",
+          "evidence_type": "work_experience",
+          "competencies": ["Clinical laboratory"],
+          "transferable_to": ["Application Specialist"],
+          "verification": "observed"
+        }]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Application Specialist | HPLC",
+        "company": "Synthetic Co",
+        "description": "Synthetic representation fixture.",
+        "required_skills": ["HPLC"]
+      },
+      "expected": {
+        "band": "weak",
+        "required_ceiling_reason": "no_structured_skill_bridge",
+        "unmatched_required_skills": ["HPLC"]
+      }
+    },
+    {
+      "id": "alias_equivalents_count_once",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Technical Support Specialist"],
+        "role_preferences": [{"role": "Technical Support Specialist", "tier": "primary"}],
+        "evidence": [
+          {
+            "title": "Support A",
+            "evidence_type": "work_project",
+            "competencies": ["Troubleshooting"],
+            "transferable_to": ["Technical Support Specialist"],
+            "verification": "user_confirmed"
+          },
+          {
+            "title": "Support B",
+            "evidence_type": "work_project",
+            "competencies": ["Solução de problemas"],
+            "transferable_to": ["Technical Support Specialist"],
+            "verification": "observed"
+          },
+          {
+            "title": "Support C",
+            "evidence_type": "work_project",
+            "competencies": ["Problem solving"],
+            "transferable_to": ["Technical Support Specialist"],
+            "verification": "source_supported"
+          }
+        ]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Technical Support Specialist",
+        "company": "Synthetic Co",
+        "description": "Synthetic representation fixture.",
+        "required_skills": ["Troubleshooting", "Solução de problemas"]
+      },
+      "expected": {
+        "band": "supported",
+        "distinct_matched_competencies": 1,
+        "best_signal_verification": "observed"
+      }
+    },
+    {
+      "id": "generic_training_does_not_match_client_training",
+      "profile": {
+        "headline": "Synthetic Candidate",
+        "target_roles": ["Application Specialist"],
+        "role_preferences": [{"role": "Application Specialist", "tier": "primary"}],
+        "evidence": [{
+          "title": "General training",
+          "evidence_type": "work_experience",
+          "competencies": ["Treinamento"],
+          "transferable_to": ["Application Specialist"],
+          "verification": "observed"
+        }]
+      },
+      "job": {
+        "source": "synthetic",
+        "title": "Application Specialist",
+        "company": "Synthetic Co",
+        "description": "Synthetic representation fixture.",
+        "required_skills": ["Treinamento de clientes"]
+      },
+      "expected": {
+        "band": "weak",
+        "required_ceiling_reason": "no_structured_skill_bridge",
+        "unmatched_required_skills": ["Treinamento de clientes"]
+      }
+    }
+  ]
+}

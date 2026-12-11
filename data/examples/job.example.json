@@ -1,0 +1,26 @@
+{
+  "source": "fixture",
+  "external_id": "fixture-kam-001",
+  "title": "Key Account Manager",
+  "company": "MedTech Exemplo",
+  "description": "Vaga sintética para validar o pipeline local do CareerLab.",
+  "url": "https://example.com/jobs/kam-001?utm_source=careerlab",
+  "location": "Bauru, SP",
+  "work_mode": "hybrid",
+  "seniority": "manager",
+  "employment_type": "full_time",
+  "required_skills": [
+    "vendas B2B",
+    "key account management",
+    "negociação"
+  ],
+  "preferred_skills": [
+    "diagnóstico laboratorial",
+    "CRM"
+  ],
+  "required_languages": [
+    "Português"
+  ],
+  "min_years_experience": 3,
+  "published_at": "2026-09-01T12:00:00-03:00"
+}

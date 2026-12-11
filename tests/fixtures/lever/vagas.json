@@ -1,0 +1,5 @@
+[
+ {"id": "aaaa-0001", "text": "Engenheira de Software", "hostedUrl": "https://jobs.lever.co/exemplo/aaaa-0001", "createdAt": 1761000000000, "workplaceType": "remote", "categories": {"location": "Brazil", "team": "Eng"}, "descriptionPlain": "Construa servicos de dados.", "description": "<p>Construa servicos de dados.</p>"},
+ {"id": "aaaa-0002", "text": "Analista de Suporte", "hostedUrl": "https://jobs.lever.co/exemplo/aaaa-0002", "createdAt": 1761100000000, "workplaceType": "hybrid", "categories": {"location": "Curitiba"}, "description": "<p>Atenda clientes &amp; times.</p>"},
+ {"id": "aaaa-0003", "text": "Gerente Comercial", "hostedUrl": "https://jobs.lever.co/exemplo/aaaa-0003", "createdAt": 1761200000000, "workplaceType": "on-site", "categories": {"location": "Recife"}, "descriptionPlain": "Venda."}
+]

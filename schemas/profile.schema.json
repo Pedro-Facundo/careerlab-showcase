@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://careerlab.local/schemas/profile.schema.json",
+  "title": "CareerLab Candidate Profile",
+  "type": "object",
+  "required": [
+    "headline"
+  ],
+  "properties": {
+    "headline": {"type": "string", "minLength": 1},
+    "summary": {"type": "string"},
+    "seniority": {"type": "string", "enum": ["intern", "junior", "mid", "senior", "specialist", "lead", "manager", "director", "executive", "unknown"]},
+    "skills": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "target_roles": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "role_preferences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["role", "tier"],
+        "properties": {
+          "role": {"type": "string", "minLength": 1},
+          "tier": {"type": "string", "enum": ["primary", "adjacent", "development", "fallback"]},
+          "rationale": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "preferred_locations": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "preferred_work_modes": {
+      "type": "array",
+      "items": {"type": "string", "enum": ["onsite", "hybrid", "remote", "unknown"]},
+      "uniqueItems": true
+    },
+    "industries": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "excluded_roles": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "excluded_companies": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "willing_to_travel": {"type": ["boolean", "null"]},
+    "eligibility_facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["key", "value"],
+        "properties": {
+          "key": {"type": "string", "minLength": 1},
+          "value": {"type": "string", "minLength": 1},
+          "verification": {"type": "string", "enum": ["unverified", "user_confirmed", "source_supported", "observed"]},
+          "source_refs": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+        },
+        "additionalProperties": false
+      }
+    },
+    "experiences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["company", "title"],
+        "properties": {
+          "company": {"type": "string"},
+          "title": {"type": "string"},
+          "start_date": {"type": ["string", "null"], "format": "date"},
+          "end_date": {"type": ["string", "null"], "format": "date"},
+          "start_period": {"type": ["string", "null"], "pattern": "^\\d{4}(?:-\\d{2})?$"},
+          "end_period": {"type": ["string", "null"], "pattern": "^\\d{4}(?:-\\d{2})?$"},
+          "summary": {"type": "string"},
+          "skills": {"type": "array", "items": {"type": "string"}}
+        },
+        "additionalProperties": false
+      }
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["institution", "course"],
+        "properties": {
+          "institution": {"type": "string"},
+          "course": {"type": "string"},
+          "level": {"type": "string"},
+          "completed_at": {"type": ["string", "null"], "format": "date"},
+          "start_period": {"type": ["string", "null"], "pattern": "^\\d{4}(?:-\\d{2})?$"},
+          "end_period": {"type": ["string", "null"], "pattern": "^\\d{4}(?:-\\d{2})?$"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "proficiency"],
+        "properties": {
+          "name": {"type": "string"},
+          "proficiency": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "evidence_type"],
+        "properties": {
+          "title": {"type": "string", "minLength": 1},
+          "evidence_type": {"type": "string", "enum": ["work_experience", "work_project", "personal_project", "education", "certification", "other"]},
+          "competencies": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "context": {"type": "string"},
+          "action": {"type": "string"},
+          "outcome": {"type": "string"},
+          "transferable_to": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "verification": {"type": "string", "enum": ["unverified", "user_confirmed", "source_supported", "observed"]},
+          "source_refs": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+        },
+        "additionalProperties": false
+      }
+    },
+    "metadata": {"type": "object", "additionalProperties": {"type": ["string", "number", "boolean"]}}
+  },
+  "additionalProperties": false
+}

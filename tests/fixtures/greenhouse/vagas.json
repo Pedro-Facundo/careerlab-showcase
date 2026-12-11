@@ -1,0 +1,5 @@
+{"jobs": [
+ {"id": 7001, "title": "Engenheiro de Dados", "absolute_url": "https://boards.greenhouse.io/exemplo/jobs/7001", "location": {"name": "Remote, Brazil"}, "updated_at": "2026-11-01T10:00:00-03:00", "first_published": "2026-10-20T09:00:00-03:00", "company_name": "Exemplo SA", "content": "&lt;p&gt;Trabalhe com dados &amp;amp; pipelines.&lt;/p&gt;"},
+ {"id": 7002, "title": "Designer de Produto", "absolute_url": "https://boards.greenhouse.io/exemplo/jobs/7002", "location": {"name": "Sao Paulo"}, "updated_at": "2026-11-02T10:00:00-03:00", "company_name": "Exemplo SA", "content": "&lt;p&gt;Desenhe interfaces.&lt;/p&gt;"},
+ {"id": 7003, "title": "Analista Financeiro", "absolute_url": "https://boards.greenhouse.io/exemplo/jobs/7003", "location": {"name": "Remoto"}, "updated_at": "2026-11-03T10:00:00-03:00", "content": "&lt;p&gt;Planilhas.&lt;/p&gt;"}
+], "meta": {"total": 3}}

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://careerlab.local/schemas/job.schema.json",
+  "title": "CareerLab Job Opportunity",
+  "type": "object",
+  "required": ["source", "title", "company", "description"],
+  "properties": {
+    "source": {"type": "string", "minLength": 1},
+    "external_id": {"type": ["string", "null"]},
+    "title": {"type": "string", "minLength": 1},
+    "company": {"type": "string", "minLength": 1},
+    "description": {"type": "string"},
+    "url": {"type": ["string", "null"], "format": "uri"},
+    "location": {"type": ["string", "null"]},
+    "work_mode": {"type": "string", "enum": ["onsite", "hybrid", "remote", "unknown"]},
+    "seniority": {
+      "type": "string",
+      "enum": ["intern", "junior", "mid", "senior", "specialist", "lead", "manager", "director", "executive", "unknown"]
+    },
+    "employment_type": {
+      "type": "string",
+      "enum": ["full_time", "part_time", "contract", "temporary", "internship", "other", "unknown"]
+    },
+    "required_skills": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "preferred_skills": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "required_languages": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "language_requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "proficiency"],
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "proficiency": {"type": "string", "minLength": 1}
+        },
+        "additionalProperties": false
+      }
+    },
+    "eligibility_requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["key", "expected_value"],
+        "properties": {
+          "key": {"type": "string", "minLength": 1},
+          "expected_value": {"type": "string", "minLength": 1},
+          "description": {"type": "string"},
+          "remediation_fact_key": {"type": ["string", "null"], "minLength": 1},
+          "remediation_expected_value": {"type": ["string", "null"], "minLength": 1}
+        },
+        "dependentRequired": {
+          "remediation_fact_key": ["remediation_expected_value"],
+          "remediation_expected_value": ["remediation_fact_key"]
+        },
+        "additionalProperties": false
+      }
+    },
+    "min_years_experience": {"type": ["number", "null"], "minimum": 0},
+    "salary_min": {"type": ["number", "null"], "minimum": 0},
+    "salary_max": {"type": ["number", "null"], "minimum": 0},
+    "salary_currency": {"type": ["string", "null"]},
+    "published_at": {"type": ["string", "null"], "format": "date-time"},
+    "collected_at": {"type": ["string", "null"], "format": "date-time"}
+  },
+  "additionalProperties": false
+}

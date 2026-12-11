@@ -1,0 +1,58 @@
+{
+  "headline": "Profissional comercial B2B em tecnologia para saúde",
+  "summary": "Perfil sintético usado somente para desenvolvimento e testes do CareerLab.",
+  "seniority": "manager",
+  "skills": [
+    "vendas B2B",
+    "key account management",
+    "diagnóstico laboratorial",
+    "negociação",
+    "CRM"
+  ],
+  "target_roles": [
+    "Key Account Manager",
+    "Gerente de Contas",
+    "Business Development Manager",
+    "Solutions Consultant"
+  ],
+  "preferred_locations": [
+    "Bauru, SP",
+    "São Paulo, SP"
+  ],
+  "preferred_work_modes": [
+    "hybrid",
+    "remote"
+  ],
+  "industries": [
+    "healthcare",
+    "medtech",
+    "diagnostics",
+    "healthtech"
+  ],
+  "willing_to_travel": true,
+  "experiences": [
+    {
+      "company": "Empresa Exemplo",
+      "title": "Gerente de Contas",
+      "start_date": "2022-01-01",
+      "summary": "Gestão de contas e desenvolvimento comercial B2B.",
+      "skills": ["vendas B2B", "negociação"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Instituição Exemplo",
+      "course": "Ciências da Saúde",
+      "level": "graduação"
+    }
+  ],
+  "languages": [
+    {
+      "name": "Português",
+      "proficiency": "nativo"
+    }
+  ],
+  "metadata": {
+    "fixture": "true"
+  }
+}

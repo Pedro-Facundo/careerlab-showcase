@@ -1,0 +1,61 @@
+{
+ "data": [
+  {
+   "id": 900001,
+   "name": "Analista de Teste 0",
+   "applicationDeadline": "2027-12-31T00:00:00.000Z",
+   "description": "<p>Descrição sintética da vaga 0.</p><ul><li>Item &amp; outro</li></ul>",
+   "careerPageName": "Empresa Exemplo 0",
+   "careerPageLogo": "https://example.invalid/logo.png",
+   "careerPageUrl": "",
+   "type": "vacancy_type_effective",
+   "publishedDate": "2026-11-03T18:35:32.969Z",
+   "workplaceType": "remote",
+   "city": "Sao Paulo",
+   "state": "São Paulo",
+   "jobUrl": "https://empresa0.gupy.io/job/ZXhlbXBsbw0?jobBoardSource=gupy_portal",
+   "badges": {
+    "friendlyBadge": true,
+    "isPWD": true
+   },
+   "disabilities": true
+  },
+  {
+   "id": 900002,
+   "name": "Analista de Teste 1",
+   "applicationDeadline": null,
+   "description": "<p>Descrição sintética da vaga 1.</p><ul><li>Item &amp; outro</li></ul>",
+   "careerPageName": "Empresa Exemplo 1",
+   "careerPageLogo": "https://example.invalid/logo.png",
+   "careerPageUrl": "",
+   "type": "vacancy_type_effective",
+   "publishedDate": "2023-11-17T18:48:57.545Z",
+   "workplaceType": "remote",
+   "city": "São Paulo",
+   "state": "São Paulo",
+   "jobUrl": "https://empresa1.gupy.io/job/ZXhlbXBsbw1?jobBoardSource=gupy_portal",
+   "disabilities": false
+  },
+  {
+   "id": 900003,
+   "name": "Analista de Teste 2",
+   "applicationDeadline": null,
+   "description": "<p>Descrição sintética da vaga 2.</p><ul><li>Item &amp; outro</li></ul>",
+   "careerPageName": "Empresa Exemplo 2",
+   "careerPageLogo": "https://example.invalid/logo.png",
+   "careerPageUrl": "",
+   "type": "vacancy_legal_entity",
+   "publishedDate": "2023-06-05T19:07:53.107Z",
+   "workplaceType": "remote",
+   "city": "São Paulo",
+   "state": "São Paulo",
+   "jobUrl": "https://empresa2.gupy.io/job/ZXhlbXBsbw2?jobBoardSource=gupy_portal",
+   "disabilities": false
+  }
+ ],
+ "pagination": {
+  "total": 5,
+  "limit": 3,
+  "offset": 0
+ }
+}
